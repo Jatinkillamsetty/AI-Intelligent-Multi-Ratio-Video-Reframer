@@ -1,0 +1,10 @@
+opencv-python>=4.8.0
+torch>=2.1.0
+ultralytics>=8.1.0
+mediapipe>=0.10.20
+scenedetect>=0.6.4
+ffmpeg-python>=0.2.0
+numpy>=1.24.0
+scipy>=1.11.0
+streamlit>=1.32.0
+pytest>=8.0.0
